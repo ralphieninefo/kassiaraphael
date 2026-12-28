@@ -238,8 +238,8 @@ window.SITE_CONTENT = {
     fr_status: "needs native review"
   },
   block_text2: {
-    en: "<strong>Booking opens February&nbsp;1 and closes February&nbsp;28, 2027.</strong> To reserve, email <a href=\"mailto:info@hotelcastelvecchio.com?subject=Sirvent%E2%80%93Filkins%20wedding%20%E2%80%93%20room%20block\">info@hotelcastelvecchio.com</a> and mention the Sirvent–Filkins wedding. After February&nbsp;28, any remaining rooms are released at the hotel’s regular prices, so we’d encourage you to book within that window.",
-    fr: "<strong>Les réservations seront ouvertes du 1<sup>er</sup> au 28&nbsp;février 2027.</strong> Pour réserver, écrivez à <a href=\"mailto:info@hotelcastelvecchio.com?subject=Sirvent%E2%80%93Filkins%20wedding%20%E2%80%93%20room%20block\">info@hotelcastelvecchio.com</a> en mentionnant le mariage Sirvent–Filkins. Après le 28&nbsp;février, les chambres restantes seront remises en vente au tarif habituel de l’hôtel&nbsp;; nous vous invitons donc à réserver pendant cette période.",
+    en: "<strong>To get the wedding rate, book between February&nbsp;1 and&nbsp;28, 2027.</strong> The rates above are available only during this window. To book, email <a href=\"mailto:info@hotelcastelvecchio.com?subject=Sirvent%E2%80%93Filkins%20wedding%20%E2%80%93%20room%20block\">info@hotelcastelvecchio.com</a> and mention the Sirvent&#8209;Filkins wedding. After February&nbsp;28, any remaining rooms return to the hotel’s regular prices.",
+    fr: "<strong>Pour bénéficier du tarif du mariage, réservez entre le 1<sup>er</sup> et le 28&nbsp;février 2027.</strong> Les tarifs indiqués ci&#8209;dessus ne sont valables que pendant cette période. Pour réserver, écrivez à <a href=\"mailto:info@hotelcastelvecchio.com?subject=Sirvent%E2%80%93Filkins%20wedding%20%E2%80%93%20room%20block\">info@hotelcastelvecchio.com</a> en mentionnant le mariage Sirvent&#8209;Filkins. Après le 28&nbsp;février, les chambres restantes repassent aux tarifs habituels de l’hôtel.",
     fr_status: "needs native review"
   },
   block_text3: {
